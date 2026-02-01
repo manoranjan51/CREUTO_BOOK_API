@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Books API — Node.js Interview Task</title>
+  <!-- <title>Books API — Node.js Interview Task</title>
   <style>
     body {
       font-family: Arial, Helvetica, sans-serif;
@@ -37,7 +37,7 @@
     ul {
       margin-left: 20px;
     }
-  </style>
+  </style> -->
 </head>
 <body>
 
